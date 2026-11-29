@@ -5,9 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="BlakeTools: Bitcoin Blake price, hashrate, converter and sentiment tools.">
-  <title>BlakeTools | Bitcoin Blake</title>
-
+  <meta name="description" content="BlakeTools: Bitcoin Blake price, live hashrate, converter and sentiment tools.">
+  <title>BlakeTools</title>
   <style>
     :root {
       color-scheme: light;
@@ -20,26 +19,18 @@
       --line: #e2e2df;
     }
 
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
       background: var(--bg);
       color: var(--text);
-      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       line-height: 1.5;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
 
     .wrap {
       width: min(1080px, calc(100% - 40px));
@@ -77,9 +68,7 @@
       font-size: 13px;
     }
 
-    nav a:hover {
-      color: var(--orange);
-    }
+    nav a:hover { color: var(--orange); }
 
     .hero {
       padding: 92px 0 68px;
@@ -101,9 +90,7 @@
       letter-spacing: -.065em;
     }
 
-    h1 span {
-      color: var(--orange);
-    }
+    h1 span { color: var(--orange); }
 
     .intro {
       color: var(--muted);
@@ -128,11 +115,6 @@
       font-weight: 750;
       background: var(--orange);
       color: #ffffff;
-      transition: opacity .2s;
-    }
-
-    .button:hover {
-      opacity: .85;
     }
 
     .button.secondary {
@@ -179,7 +161,7 @@
     }
 
     .card:hover {
-      border-color: #d6a35e;
+      border-color: #67502f;
       background: var(--panel-hover);
       transform: translateY(-3px);
     }
@@ -318,19 +300,11 @@
       font-size: 12px;
     }
 
-    footer strong {
-      color: var(--text);
-    }
+    footer strong { color: var(--text); }
 
     @media (max-width: 760px) {
-      .hero {
-        padding: 68px 0 52px;
-      }
-
-      .grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
+      .hero { padding: 68px 0 52px; }
+      .grid { grid-template-columns: 1fr 1fr; }
       .featured {
         align-items: flex-start;
         flex-direction: column;
@@ -338,68 +312,31 @@
     }
 
     @media (max-width: 520px) {
-      .wrap {
-        width: min(100% - 28px, 1080px);
-      }
-
-      header {
-        padding: 18px 0;
-      }
-
-      nav {
-        gap: 13px;
-        font-size: 12px;
-      }
-
-      .brand {
-        font-size: 11px;
-        gap: 8px;
-      }
-
-      .brand-logo {
-        width: 34px;
-        height: 34px;
-      }
-
-      .grid {
-        grid-template-columns: 1fr;
-      }
-
-      .card {
-        min-height: 185px;
-      }
-
+      .wrap { width: min(100% - 28px, 1080px); }
+      header { padding: 18px 0; }
+      nav { gap: 13px; font-size: 12px; }
+      .brand { font-size: 11px; gap: 8px; }
+      .brand-logo { width: 34px; height: 34px; }
+      .grid { grid-template-columns: 1fr; }
+      .card { min-height: 185px; }
       .section-head {
         align-items: flex-start;
         flex-direction: column;
       }
-
       .donation {
         flex-direction: column;
         align-items: flex-start;
       }
-
-      .donation-qr {
-        align-self: center;
-      }
-
-      footer {
-        flex-direction: column;
-      }
+      .donation-qr { align-self: center; }
+      footer { flex-direction: column; }
     }
   </style>
 </head>
-
 <body>
   <div class="wrap">
-
     <header>
       <a class="brand" href="#" aria-label="BlakeTools home">
-        <img
-          class="brand-logo"
-          src="blaketools-logo.png"
-          alt="Bitcoin Blake logo"
-        >
+        <img class="brand-logo" src="blaketools-logo.png" alt="Bitcoin Blake logo">
         <span>BLAKETOOLS</span>
       </a>
 
@@ -411,140 +348,90 @@
     </header>
 
     <main>
-
       <section class="hero">
-        <div class="eyebrow">Bitcoin Blake tools</div>
-
-        <h1>
-          Bitcoin <span>Blake.</span><br>
-          BlakeTools
-        </h1>
-
+        <div class="eyebrow">Independent tools for the Blake chain</div>
+        <h1>Bitcoin <span>Blake.</span><br>BlakeTools</h1>
         <p class="intro">
           A collection of tools to track, understand and explore Bitcoin Blake.
-          Price, network hashrate, conversion and market sentiment.
+          Price, network hashrate, conversion and market sentiment, all in one place.
         </p>
 
         <div class="hero-links">
           <a class="button" href="#tools">Explore the tools ↘</a>
-
-          <a
-            class="button secondary"
-            href="https://blakesentiment.vercel.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Open Blake Sentiment ↗
-          </a>
+          <a class="button secondary" href="https://blakesentiment.vercel.app/" target="_blank" rel="noopener noreferrer">Open Blake Sentiment ↗</a>
         </div>
       </section>
 
       <section id="tools">
         <div class="section-head">
           <h2>The Blake toolkit</h2>
-          <p>Three tools. One ecosystem.</p>
+          <p>Four tools. One ecosystem.</p>
         </div>
 
         <div class="grid">
-
-          <a
-            class="card"
-            href="https://btcblake.vercel.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a class="card" href="https://btcblake.vercel.app/" target="_blank" rel="noopener noreferrer">
             <div class="card-top">
               <span class="symbol">01 / PRICE</span>
               <span class="arrow">↗</span>
             </div>
-
             <h3>Blake Price Check</h3>
             <p>Check the current Bitcoin Blake price.</p>
             <span class="open">Open tool ↗</span>
           </a>
 
-          <a
-            class="card"
-            href="https://blakehash.vercel.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a class="card" href="https://blakehash.vercel.app/" target="_blank" rel="noopener noreferrer">
             <div class="card-top">
               <span class="symbol">02 / NETWORK</span>
               <span class="arrow">↗</span>
             </div>
-
             <h3>Blake Live Hashrate</h3>
             <p>Follow the live hashrate of the Blake network.</p>
             <span class="open">Open tool ↗</span>
           </a>
 
-          <a
-            class="card"
-            href="https://blake2sha.vercel.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a class="card" href="https://blake2sha.vercel.app/" target="_blank" rel="noopener noreferrer">
             <div class="card-top">
               <span class="symbol">03 / CONVERT</span>
               <span class="arrow">↗</span>
             </div>
-
             <h3>Blake Converter</h3>
             <p>Convert between Bitcoin Blake, SHA, USD and EUR.</p>
             <span class="open">Open tool ↗</span>
           </a>
-
         </div>
-      </section>
-
-      <section class="featured" id="sentiment">
-        <div>
-          <span class="tag">Introducing</span>
-          <h2>BLAKE SENTIMENT</h2>
-          <p>Fear and Greed Index for Bitcoin Blake.</p>
-        </div>
-
-        <a
-          class="button"
-          href="https://blakesentiment.vercel.app/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Explore sentiment ↗
-        </a>
       </section>
 
       <section class="donation" id="donate">
         <div>
           <span class="tag">Support BlakeTools</span>
           <h2>Enjoying the tools?</h2>
-          <p>Send a donation to support their development.</p>
-
-          <code class="donation-address">
-            bc1qt59feseuqngdcx35pypsyt435a7m5r8cf49s73
-          </code>
+          <p>Send a donation in Bitcoin Blake to support their development.</p>
+          <code class="donation-address">bc1qt59feseuqngdcx35pypsyt435a7m5r8cf49s73</code>
         </div>
 
         <div class="donation-qr">
-          <img
-            src="donation-qr.png"
-            alt="Bitcoin Blake donation QR code"
-          >
-          <span>Scan to donate</span>
+          <img src="donation-qr.png" alt="Bitcoin Blake donation QR code">
+          <span>Scan to donate in Bitcoin Blake</span>
         </div>
       </section>
 
+      <section class="featured" id="sentiment">
+        <div>
+          <span class="tag">Market indicator</span>
+          <h2>BLAKE SENTIMENT</h2>
+          <p>
+            A Fear and Greed Index built for Bitcoin Blake.
+            Get a snapshot of market sentiment through a dedicated Blake focused indicator.
+          </p>
+        </div>
+
+        <a class="button" href="https://blakesentiment.vercel.app/" target="_blank" rel="noopener noreferrer">Explore sentiment ↗</a>
+      </section>
     </main>
 
     <footer>
-      <span>
-        <strong>BLAKETOOLS</strong> · Bitcoin Blake tools
-      </span>
-
-      <span>Bitcoin Blake · BlakeTools</span>
+      <span><strong>BLAKETOOLS</strong></span>
     </footer>
-
   </div>
 </body>
 </html>
