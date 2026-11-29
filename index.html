@@ -4,21 +4,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111111">
-  <meta name="description" content="BlakeTools: Bitcoin Blake price, live hashrate, converter and sentiment tools.">
-
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="BlakeTools: Bitcoin Blake price, hashrate, converter and sentiment tools.">
   <title>BlakeTools | Bitcoin Blake</title>
 
   <style>
     :root {
-      color-scheme: dark;
-      --bg: #101010;
-      --panel: #191919;
-      --panel-hover: #202020;
-      --text: #f5f3ef;
-      --muted: #a5a29d;
-      --orange: #f7931a;
-      --line: #303030;
+      color-scheme: light;
+      --bg: #ffffff;
+      --panel: #f7f7f5;
+      --panel-hover: #efefec;
+      --text: #191919;
+      --muted: #686868;
+      --orange: #e88712;
+      --line: #e2e2df;
     }
 
     * {
@@ -68,6 +67,7 @@
       width: 42px;
       height: 42px;
       object-fit: contain;
+      border-radius: 50%;
     }
 
     nav {
@@ -127,7 +127,12 @@
       font-size: 13px;
       font-weight: 750;
       background: var(--orange);
-      color: #17120b;
+      color: #ffffff;
+      transition: opacity .2s;
+    }
+
+    .button:hover {
+      opacity: .85;
     }
 
     .button.secondary {
@@ -174,7 +179,7 @@
     }
 
     .card:hover {
-      border-color: #67502f;
+      border-color: #d6a35e;
       background: var(--panel-hover);
       transform: translateY(-3px);
     }
@@ -220,9 +225,9 @@
     .featured {
       margin-top: 42px;
       padding: 28px;
-      border: 1px solid #5b421f;
+      border: 1px solid #efd2a8;
       border-radius: 8px;
-      background: linear-gradient(120deg, #21190f, #171717 65%);
+      background: linear-gradient(120deg, #fff4e4, #fafafa 65%);
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -291,7 +296,7 @@
       width: 140px;
       height: 140px;
       object-fit: contain;
-      background: #fff;
+      background: #ffffff;
       border-radius: 6px;
     }
 
@@ -497,9 +502,7 @@
         <div>
           <span class="tag">Introducing</span>
           <h2>BLAKE SENTIMENT</h2>
-          <p>
-            Fear and Greed Index for Bitcoin Blake.
-          </p>
+          <p>Fear and Greed Index for Bitcoin Blake.</p>
         </div>
 
         <a
